@@ -2,7 +2,6 @@
 ## Sistem Pencatatan Pembayaran Tagihan Bulanan
 
 **Nama  :** Wildan Fahri Kusuma
-**NIM   :** 2606063
 **Kelas :** MKB 1B
 **Mata Kuliah :** Algoritma dan Pemrograman C
 
