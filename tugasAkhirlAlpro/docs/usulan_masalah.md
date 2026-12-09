@@ -23,7 +23,7 @@ Selama ini pengguna mencatat tagihan di catatan ponsel atau kertas, namun catata
 
 ## 3. Bukti Tahap Empathize
 
-> *Catatan pengamatan pribadi (simulasi/anonim):*
+> *Catatan pengamatan pribadi:*
 >
 > Seorang mahasiswa tinggal di kost dan memiliki 5 tagihan rutin per bulan. Pada suatu hari ia mendapat peringatan bahwa tagihan internet-nya sudah jatuh tempo dan terancam diputus. Ternyata ia lupa karena tanggal jatuh tempo berbeda-beda untuk setiap tagihan. Ia mengaku tidak punya cara mudah untuk melihat tagihan mana yang paling mendesak harus dibayar.
 
